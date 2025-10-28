@@ -1,0 +1,31 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+
+# Rider
+.idea/
+
+# Logs
+*.log
+
+# User-specific files
+*.dbmdl
+*.jfm
+
+# Publish output
+publish/
+
+# git ignore temp files
+*.tmp
+*.temp
+
+# Mac/Linux system files
+.DS_Store
+Thumbs.db
